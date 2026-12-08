@@ -1,0 +1,4 @@
+/target/
+/dist/
+*.cdx.json
+*.spdx.json

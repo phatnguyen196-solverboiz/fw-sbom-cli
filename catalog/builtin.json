@@ -1,0 +1,32 @@
+{
+  "schema_version": 1,
+  "entries": [
+    {
+      "component": "freertos",
+      "version": "11.1.0",
+      "commit": "dbf70559b27d39c1fdb68dfb9a32140b6a6777a0",
+      "files": {
+        "queue.c": "b2b3f65e2c6e250d6cbb17ed148194a09396cfc006c1768dafa1f60bc5be0ef2",
+        "tasks.c": "cb61b2fedc7689d1879134bb58ec3c8b21d23729ae4e2e2343e537f4caa3a3de"
+      }
+    },
+    {
+      "component": "lwip",
+      "version": "2.2.1",
+      "commit": "77dcd25a72509eb83f72b033d219b1d40cd8eb95",
+      "files": {
+        "src/core/tcp.c": "96acfb158952b3136da3130c80c9ba0d26ba092cf1727eb5e666b3d23cd6021c",
+        "src/core/tcp_in.c": "66709e6f5e630e9aa92d22a7e785d330a6bb42be973df42811fa310beebab230"
+      }
+    },
+    {
+      "component": "mbedtls",
+      "version": "3.6.4",
+      "commit": "c765c831e5c2a0971410692f92f7a81d6ec65ec2",
+      "files": {
+        "library/ssl_tls.c": "87e3faf70352a178183838195f0d530ec37667839ee489135bf384a805cacb34",
+        "library/x509_crt.c": "a8adcdf545beaf2bc71ed311c67d7710c36b35fe6a906b4d2b16b7b2e3d4c534"
+      }
+    }
+  ]
+}
