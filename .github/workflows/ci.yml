@@ -20,8 +20,6 @@ jobs:
             platform: linux-x86_64
           - runner: windows-2025
             platform: windows-x86_64
-          - runner: macos-15
-            platform: macos-arm64
     runs-on: ${{ matrix.runner }}
     timeout-minutes: 20
     steps:

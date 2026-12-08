@@ -4,7 +4,7 @@ Inventory vendored firmware libraries from a C/C++ project or linked firmware im
 
 ## Install and scan
 
-Download the archive for your operating system and verify it against `SHA256SUMS`. To build from source, install Rust 1.88 or later and the platform linker, then run the commands below from the repository root. [Scanner releases](https://github.com/phatnguyen196-solverboiz/fw-sbom-cli/releases)
+Download the Linux or Windows x86-64 archive and verify it against `SHA256SUMS`. To build from source, install Rust 1.88 or later and the platform linker, then run the commands below from the repository root. [Scanner releases](https://github.com/phatnguyen196-solverboiz/fw-sbom-cli/releases)
 
 ```sh
 cargo install --path . --locked
